@@ -52,8 +52,8 @@ const projects = [
     },
     {
         title: 'Reliable MLOps Pipeline',
-        description: 'Building an end-to-end MLOps pipeline with data versioning, experiment tracking, automated testing, CI/CD, and containerized model deployment, plus validation and performance monitoring workflows.',
-        tags: ['Python', 'MLflow', 'DVC', 'Docker', 'FastAPI', 'GitHub Actions'],
+        description: 'End-to-end MLOps pipeline predicting U.S. flight delays on 45.8M flights, with data validation, experiment tracking, a model registry, a Dockerized FastAPI service, drift monitoring, and controlled retraining with rollback. 247 automated tests run in CI.',
+        tags: ['Python', 'MLflow', 'LightGBM', 'Docker', 'FastAPI', 'GitHub Actions'],
         categories: [
             { label: 'MLOps', color: '#0a888aff' },
             { label: 'AI', color: '#1d71f8ff' },
